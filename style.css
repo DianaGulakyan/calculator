@@ -1,0 +1,297 @@
+.calc{
+    width: 400px;
+    height: 750px;
+    background-color: black;
+    position: relative;
+    left: 500px;
+}
+.cardd{
+    display: flex;
+   position: relative;
+   top: 180px;
+}
+
+.img{
+    display: flex;
+    gap: 20px;
+    margin-left: 25px;
+}
+.img1{
+    width: 37px;
+    height: 47px;
+}
+.img2{
+    width: 35px;
+    height: 45px;
+}
+.img3{
+    margin-top: 7px;
+    width: 33px;
+    height: 33px;
+}
+.img4{
+    margin-left: 150px;
+    width: 50px;
+    height: 45px;
+}
+hr{
+    width: 360px;
+    position: relative;
+    top: 200px;
+}
+.card{
+    position: relative;
+    top: 230px;
+    left: 15px;
+    
+}
+.card1{
+    display: flex;
+    gap: 25px;
+    margin-top: 13px;
+}
+.car1{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(86, 86, 86);
+}
+.car1 p{
+    color: rgb(243, 63, 13);
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car2{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(86, 86, 86);
+}
+.car2 p{
+    color: rgb(48, 167, 15);
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car3{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(86, 86, 86);
+}
+.car3 p{
+    color: rgb(48, 167, 15);
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car4{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(86, 86, 86);
+}
+.car4 p{
+    color: rgb(48, 167, 15);
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+
+.car5{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car5 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car6{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car6 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car7{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car7 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car8{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(86, 86, 86);
+}
+.car8 p{
+    color: rgb(48, 167, 15);
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+
+.car9{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car9 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car10{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car10 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car11{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car11 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car12{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(86, 86, 86);
+}
+.car12 p{
+    color: rgb(48, 167, 15);
+    text-align: center;
+    margin-top: 5px;
+    font-size: 50px;
+}
+
+
+.car13{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car13 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car14{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car14 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car15{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car15 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car16{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(86, 86, 86);
+}
+.car16 p{
+    color: rgb(48, 167, 15);
+    text-align: center;
+    margin-top: 10px;
+    font-size: 40px;
+}
+
+.car17{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car17 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car18{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car18 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car19{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(41, 41, 41);
+}
+.car19 p{
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    font-size: 30px;
+}
+.car20{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(86, 86, 86);
+}
+.car20 p{
+    color: rgb(48, 167, 15);
+    text-align: center;
+    margin-top: 10px;
+    font-size: 40px;
+}
